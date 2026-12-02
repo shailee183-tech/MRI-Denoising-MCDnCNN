@@ -1,0 +1,21 @@
+EXPERIMENT 1 - FINAL FINDINGS
+=============================================
+IXI-HH: MSE 0.000969 -> 0.000459
+IXI-Guys: MSE 0.001207 -> 0.000621
+
+IXI noise 1.0%: MSE reduction -206.53%, PSNR change -4.859 dB, SSIM change -0.00297
+IXI noise 3.0%: MSE reduction 35.99%, PSNR change 1.936 dB, SSIM change 0.00763
+IXI noise 5.0%: MSE reduction 53.06%, PSNR change 3.283 dB, SSIM change 0.02439
+IXI noise 7.0%: MSE reduction 55.52%, PSNR change 3.518 dB, SSIM change 0.04238
+IXI noise 9.0%: MSE reduction 53.91%, PSNR change 3.365 dB, SSIM change 0.05749
+IXI noise 11.0%: MSE reduction 51.58%, PSNR change 3.151 dB, SSIM change 0.06941
+IXI noise 13.0%: MSE reduction 48.68%, PSNR change 2.897 dB, SSIM change 0.07686
+IXI noise 15.0%: MSE reduction 45.97%, PSNR change 2.675 dB, SSIM change 0.08123
+
+BrainWeb 3%: MSE reduction 42.96%, PSNR improvement 2.439 dB, SSIM improvement 0.02458
+BrainWeb 5%: MSE reduction 54.93%, PSNR improvement 3.461 dB, SSIM improvement 0.05744
+BrainWeb 7%: MSE reduction 56.99%, PSNR improvement 3.665 dB, SSIM improvement 0.08587
+BrainWeb 9%: MSE reduction 56.04%, PSNR improvement 3.569 dB, SSIM improvement 0.10518
+
+Important limitation: The model showed over-denoising at the 1% IXI noise level. Results at other noise levels should be interpreted separately.
+BrainWeb is an independent simulated dataset, not real patient-data validation.

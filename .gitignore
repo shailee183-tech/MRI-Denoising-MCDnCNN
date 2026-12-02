@@ -1,0 +1,21 @@
+# Raw MRI datasets
+data/raw/
+
+# Large MRI volumes and training arrays
+*.nii
+*.nii.gz
+*.mnc
+*.mnc.gz
+*.npz
+*.gz
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Temporary files
+*.tmp
